@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./img/profile-professional.svg" alt="Leonardo Cunha — Business Analysis, Análise e Desenvolvimento de Sistemas, sustentação e desenvolvimento assistido por IA" width="100%"/>
+  <img src="./img/profile-professional.svg" alt="Leonardo Cunha — Business Analysis, Análise e Desenvolvimento de Sistemas, sustentação e desenvolvimento de soluções com IA" width="100%"/>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Sou profissional de Tecnologia da Informação com mais de cinco anos de experi�
 
 Minha trajetória combina desenvolvimento, suporte e sustentação de sistemas, análise técnico-funcional, integrações e Business Analysis em ambientes corporativos no Brasil e em Portugal. A experiência em operação e investigação de problemas fundamenta a maneira como concebo, especifico e valido soluções hoje.
 
-Atualmente, na **UpexFlow**, conduzo projetos próprios de desenvolvimento assistido por IA: concepção, requisitos, decisões arquiteturais, gerenciamento de contexto, integração de componentes, validação, versionamento e implantação. Utilizo agentes de IA como ferramentas de engenharia, mantendo a responsabilidade pelas decisões, pelo escopo e pela qualidade das entregas.
+Atualmente, à frente da **UpexFlow**, concebo e desenvolvo soluções tecnológicas, integrando inteligência artificial ao processo de engenharia de software. Minha atuação abrange requisitos, arquitetura, gerenciamento de contexto, integração de componentes, validação, versionamento e implantação, em colaboração com agentes de IA e com responsabilidade pelas decisões técnicas e pela qualidade das entregas.
 
 ## Trajetória profissional
 
@@ -26,7 +26,7 @@ Atualmente, na **UpexFlow**, conduzo projetos próprios de desenvolvimento assis
 | 2023–2024 | **Analista Programador Pleno** · NTT DATA / Ambev e CPFL Energia | Análise técnico-funcional e sustentação de sistemas, integrações SAP/Workday, investigação de inconsistências, monitoramento de automações RPA. |
 | 2021–2023 | **Programador CJ** · NTT DATA / Ambev | Suporte e sustentação de aplicações corporativas e integrações, investigação de fluxos e falhas com SQL, XML e logs, incidentes e mudanças. |
 | 2021 | **Estagiário de TI** · Árpia Tecnologia | Desenvolvimento front-end, manutenção web, HTML, CSS, JavaScript, AngularJS, Bootstrap e Git. |
-| Projetos próprios · atual | **UpexFlow** | Desenvolvimento assistido por IA, arquitetura, automações, infraestrutura e evolução de produtos tecnológicos. |
+| Projetos próprios · atual | **UpexFlow** | Desenvolvimento de soluções com IA, arquitetura, automações, infraestrutura e evolução de produtos tecnológicos. |
 
 ## Projetos em destaque
 
@@ -104,14 +104,14 @@ Sites e serviços modulares, internacionalização, desenvolvimento e homologaç
 
 ## Competências e tecnologias
 
-A experiência corporativa e as tecnologias dos projetos próprios têm níveis de atuação distintos: as linguagens e frameworks dos projetos recentes são utilizados em desenvolvimento assistido por IA, com integração e validação técnica.
+A experiência corporativa e as tecnologias dos projetos próprios têm níveis de atuação distintos: as linguagens e frameworks dos projetos recentes integram projetos desenvolvidos em colaboração com agentes de IA, com integração e validação técnica.
 
 | Área | Experiência e ferramentas |
 | --- | --- |
 | **Business Analysis e análise técnico-funcional** | Requisitos, stakeholders, processos, SoW, critérios de aceite, análise de impacto e documentação. |
 | **Sustentação e operação** | Incidentes, problemas, mudanças, SLA, investigação de causa-raiz, ServiceNow, Jira, Unix/Linux, SSH/SFTP. |
 | **Dados e integrações corporativas** | Oracle/SQL, leitura PL/SQL, XML, DataStage/ETL, SAP e Workday. |
-| **Desenvolvimento e integração assistidos por IA** | Python, JavaScript/TypeScript, Node.js, React, Tauri/Rust, FastAPI, APIs e webhooks — conforme a arquitetura de cada projeto. |
+| **Desenvolvimento e integração com IA** | Python, JavaScript/TypeScript, Node.js, React, Tauri/Rust, FastAPI, APIs e webhooks — conforme a arquitetura de cada projeto. |
 | **Engenharia de contexto e automações** | ChatGPT, Claude, Gemini, Copilot, agentes, MCP, n8n, prompts, documentação de contexto e recuperação. |
 | **Infraestrutura e governança técnica** | Git/GitHub, branches, releases, Docker, EasyPanel, VPS Linux, DNS, HTTPS, Traefik, Authelia, PostgreSQL e SQLite. |
 
@@ -121,7 +121,7 @@ A experiência corporativa e as tecnologias dos projetos próprios têm níveis 
 flowchart TD
     A["Necessidade de negócio"] --> B["Requisitos e critérios de aceite"]
     B --> C["Arquitetura e plano de execução"]
-    C --> D["Contexto e implementação assistida por IA"]
+    C --> D["Contexto e implementação com agentes de IA"]
     D --> E["Revisão, testes e investigação"]
     E --> F{"Critérios atendidos?"}
     F -->|Não| D
@@ -155,7 +155,7 @@ Práticas compatíveis com desenvolvimento orientado por especificações (SDD):
 
 ---
 
-**English summary:** Technology professional with experience in software development, application support, systems and business analysis, enterprise integrations and financial systems. Currently building AI-assisted software solutions, context engineering and secure infrastructure through UpexFlow projects.
+**English summary:** Technology professional with experience in software development, application support, systems and business analysis, enterprise integrations and financial systems. Currently building software solutions using AI throughout the engineering process, context engineering and secure infrastructure through UpexFlow projects.
 
 [LinkedIn](https://www.linkedin.com/in/cunha-leo/) · [UpexFlow](https://upexflow.com/)
 
