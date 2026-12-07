@@ -90,13 +90,13 @@ Ambiente remoto protegido para integração de ferramentas de IA, com DeepSeek H
 <tr>
 <td colspan="2" valign="top">
 
-### [UpexFlow](https://github.com/cunha-leo/upexflow) — Ecossistema web e serviços
+### [UpexFlow](https://upexflow.com/) — Ecossistema web e serviços
 
 Sites e serviços modulares, internacionalização, desenvolvimento e homologação, publicação e integração de aplicações.
 
 `Node.js` · `HTML/CSS/JS` · `Git` · `DNS/HTTPS`
 
-[Site institucional](https://upexflow.com/) · [Repositório](https://github.com/cunha-leo/upexflow)
+[Site institucional](https://upexflow.com/) · Código-fonte de uso interno da empresa.
 
 </td>
 </tr>
