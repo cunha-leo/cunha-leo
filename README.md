@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cunha-leo/"><img src="https://img.shields.io/badge/LinkedIn-Perfil%20profissional-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://upexflow.com/"><img src="https://img.shields.io/badge/UpexFlow-Site%20institucional-13758B?style=flat-square&amp;logoColor=white" alt="UpexFlow"/></a>
-  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/GitHub-Portf%C3%B3lio-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Portfólio"/></a>
+  <a href="https://www.linkedin.com/in/cunha-leo/"><img src="./img/nav-linkedin.svg" alt="LinkedIn" width="140" height="34"/></a>
+  &nbsp;
+  <a href="https://upexflow.com/"><img src="./img/nav-upexflow.svg" alt="UpexFlow" width="140" height="34"/></a>
+  &nbsp;
+  <a href="#projetos-em-destaque"><img src="./img/nav-portfolio.svg" alt="Portfólio" width="140" height="34"/></a>
 </p>
 
 ## Sobre mim
@@ -40,7 +42,7 @@ Motor de recuperação contextual por workspace, integrando agentes, documentaç
 
 `MCP` · `Python` · `n8n` · `PostgreSQL`
 
-[Arquitetura e evidências →](https://github.com/cunha-leo/life-mcp-engine#readme)
+[Arquitetura e evidências](https://github.com/cunha-leo/life-mcp-engine#readme)
 
 </td>
 <td width="50%" valign="top">
@@ -53,7 +55,7 @@ Transcrição multimotor, benchmark, biblioteca, prévia estruturada, cadernos, 
 
 `Tauri` · `React` · `Python` · `SQLite` · `PostgreSQL`
 
-[Vídeos e arquitetura →](https://github.com/cunha-leo/upexnote#veja-o-upexnote-em-uso)
+[Documentação técnica](https://github.com/cunha-leo/upexnote#readme) · [Demonstrações](https://github.com/cunha-leo/upexnote#demonstrações-técnicas)
 
 </td>
 </tr>
@@ -68,7 +70,7 @@ Plataforma de análise de aquisição, engajamento, jornadas e conversão. Integ
 
 `Python` · `JavaScript` · `PostgreSQL` · `APIs`
 
-[Arquitetura →](https://github.com/cunha-leo/upexflow-intelligence#readme) · [Aplicação protegida →](https://intelligence.upexflow.com/)
+[Arquitetura](https://github.com/cunha-leo/upexflow-intelligence#readme) · [Aplicação protegida](https://intelligence.upexflow.com/)
 
 </td>
 <td width="50%" valign="top">
@@ -81,7 +83,7 @@ Ambiente remoto protegido para integração de ferramentas de IA, com DeepSeek H
 
 `VPS Linux` · `Docker` · `Traefik` · `Authelia`
 
-[Arquitetura e ferramentas →](https://github.com/cunha-leo/ai-hub#readme)
+[Arquitetura e ferramentas](https://github.com/cunha-leo/ai-hub#readme)
 
 </td>
 </tr>
@@ -94,7 +96,7 @@ Sites e serviços modulares, internacionalização, desenvolvimento e homologaç
 
 `Node.js` · `HTML/CSS/JS` · `Git` · `DNS/HTTPS`
 
-[Site institucional →](https://upexflow.com/) · [Repositório →](https://github.com/cunha-leo/upexflow)
+[Site institucional](https://upexflow.com/) · [Repositório](https://github.com/cunha-leo/upexflow)
 
 </td>
 </tr>
@@ -140,9 +142,7 @@ Práticas compatíveis com desenvolvimento orientado por especificações (SDD):
 <details>
 <summary><strong>GitHub · atividade e contribuições</strong></summary>
 
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=cunha-leo&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;height=300&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
-</p>
+[Histórico de contribuições no GitHub](https://github.com/cunha-leo?tab=overview)
 
 <p align="center">
   <picture>
