@@ -22,7 +22,7 @@ Atualmente, na **UpexFlow**, conduzo projetos próprios de desenvolvimento assis
 | --- | --- | --- |
 | 2025–2026 | **Business Analyst Consultant** · Winning Consulting / TAP Air Portugal | Sistemas financeiros e Revenue Accounting, requisitos, análise de impacto, SoW, integrações, Oracle/SQL e validação end-to-end. |
 | 2023–2024 | **Analista Programador Pleno** · NTT DATA / Ambev e CPFL Energia | Análise técnico-funcional e sustentação de sistemas, integrações SAP/Workday, investigação de inconsistências, monitoramento de automações RPA. |
-| 2021–2023 | **Programador CJ** · NTT DATA / Ambev | Suporte e sustentação de aplicações corporativas, análise de código e fluxos conforme demandas, SQL, XML, logs, incidentes e mudanças. |
+| 2021–2023 | **Programador CJ** · NTT DATA / Ambev | Suporte e sustentação de aplicações corporativas e integrações, investigação de fluxos e falhas com SQL, XML e logs, incidentes e mudanças. |
 | 2021 | **Estagiário de TI** · Árpia Tecnologia | Desenvolvimento front-end, manutenção web, HTML, CSS, JavaScript, AngularJS, Bootstrap e Git. |
 | Projetos próprios · atual | **UpexFlow** | Desenvolvimento assistido por IA, arquitetura, automações, infraestrutura e evolução de produtos tecnológicos. |
 
