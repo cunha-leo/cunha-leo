@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
 <title id="title">Leonardo Cunha — Tecnologia, Negócios e Inteligência Artificial</title>
-<desc id="desc">Business Analysis, análise e desenvolvimento de sistemas, sustentação e engenharia de soluções assistida por IA.</desc>
+<desc id="desc">Business Analysis, análise e desenvolvimento de sistemas, sustentação e engenharia de soluções com IA.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1726"/><stop offset="1" stop-color="#123b47"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#49b8df"/><stop offset="1" stop-color="#44d6b0"/></linearGradient>
@@ -13,7 +13,7 @@
  <text x="78" y="61" fill="#86ded6" font-size="16" font-weight="700" letter-spacing="2.6">PORTFÓLIO PROFISSIONAL</text>
  <text x="75" y="119" fill="#ffffff" font-size="54" font-weight="700">Leonardo Cunha</text>
  <text x="78" y="158" fill="#e1ecf3" font-size="25" font-weight="600">Business Analysis · Análise e Desenvolvimento de Sistemas</text>
- <text x="78" y="190" fill="#abc8d4" font-size="20">Sustentação, integrações e desenvolvimento de soluções assistido por IA</text>
+ <text x="78" y="190" fill="#abc8d4" font-size="20">Sustentação, integrações e desenvolvimento de soluções com IA</text>
  <g transform="translate(78 224)">
   <rect width="256" height="55" rx="8" fill="#102638" stroke="#365263"/>
   <text x="15" y="22" fill="#86ded6" font-size="12" font-weight="700" letter-spacing="1">TRAJETÓRIA</text>
