@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Leonardo Cunha — Tecnologia, Negócios e Inteligência Artificial</title>
+<desc id="desc">Business Analysis, análise e desenvolvimento de sistemas, sustentação e engenharia de soluções assistida por IA.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1726"/><stop offset="1" stop-color="#123b47"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#49b8df"/><stop offset="1" stop-color="#44d6b0"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a3dbe2" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+<rect x="52" y="42" width="5" height="154" rx="2.5" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="78" y="61" fill="#86ded6" font-size="16" font-weight="700" letter-spacing="2.6">PORTFÓLIO PROFISSIONAL</text>
+ <text x="75" y="119" fill="#ffffff" font-size="54" font-weight="700">Leonardo Cunha</text>
+ <text x="78" y="158" fill="#e1ecf3" font-size="25" font-weight="600">Business Analysis · Análise e Desenvolvimento de Sistemas</text>
+ <text x="78" y="190" fill="#abc8d4" font-size="20">Sustentação, integrações e desenvolvimento de soluções assistido por IA</text>
+ <g transform="translate(78 224)">
+  <rect width="256" height="55" rx="8" fill="#102638" stroke="#365263"/>
+  <text x="15" y="22" fill="#86ded6" font-size="12" font-weight="700" letter-spacing="1">TRAJETÓRIA</text>
+  <text x="15" y="42" fill="#fff" font-size="17" font-weight="600">Brasil · Portugal</text>
+ </g>
+ <g transform="translate(346 224)">
+  <rect width="337" height="55" rx="8" fill="#102638" stroke="#365263"/>
+  <text x="15" y="22" fill="#86ded6" font-size="12" font-weight="700" letter-spacing="1">FORMAÇÃO</text>
+  <text x="15" y="42" fill="#fff" font-size="17" font-weight="600">Pós-graduação em Dados e IA</text>
+ </g>
+ <g transform="translate(695 224)">
+  <rect width="426" height="55" rx="8" fill="#102638" stroke="#365263"/>
+  <text x="15" y="22" fill="#86ded6" font-size="12" font-weight="700" letter-spacing="1">ATUAÇÃO ATUAL</text>
+  <text x="15" y="42" fill="#fff" font-size="17" font-weight="600">Projetos UpexFlow · IA aplicada</text>
+ </g>
+</g>
+<g fill="none" stroke="#7ed9d3" opacity=".5" stroke-width="1.5">
+<path d="M1012 30L1081 65L1142 35M1081 65L1133 117M1081 65L1031 120"/>
+<circle cx="1012" cy="30" r="5" fill="#7ed9d3"/><circle cx="1081" cy="65" r="11" fill="#123b47"/><circle cx="1142" cy="35" r="5" fill="#7ed9d3"/><circle cx="1133" cy="117" r="6" fill="#7ed9d3"/><circle cx="1031" cy="120" r="5" fill="#7ed9d3"/>
+</g>
+<rect x="78" y="296" width="1043" height="2" rx="1" fill="url(#accent)" opacity=".7"/>
+</svg>
